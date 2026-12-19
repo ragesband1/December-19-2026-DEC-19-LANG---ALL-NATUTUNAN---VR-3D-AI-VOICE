@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>DEC 19 LANG - ALL NATUTUNAN - VR 3D AI VOICE</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#02010a;color:#fff;font-family:Arial;padding:12px;transition:.5s}
+body.vr{transform:perspective(1000px) rotateY(7deg) scale(.97);background:#000}
+h1{text-align:center;font-size:24px}h1 span{color:#00ff00}
+.top{text-align:center}
+button{padding:12px;border-radius:12px;border:0;font-weight:bold;cursor:pointer;background:#00ff00;color:#000;margin:4px}.b2{background:#ffd600}.b3{background:#ff2d78;color:#fff}.b4{background:#00e5ff;color:#000}
+.card{background:#111133cc;border:2px solid #00ff00;border-radius:16px;padding:14px;margin:10px 0}
+input[type=range]{width:100%}
+#actor{font-size:75px;text-align:center;animation:float 1.5s infinite}@keyframes float{50%{transform:translateY(-12px) rotate(5deg)}}
+#speech{background:#fff;color:#000;border-radius:12px;padding:12px;text-align:center;font-weight:bold;margin:10px 0}
+.bar{height:16px;background:#333;border-radius:20px;overflow:hidden;margin:6px 0}.fill{height:100%;background:linear-gradient(90deg,#00ff00,#ffd600,#ff2d78);transition:.4s}
+.tabs{display:flex;gap:6px;flex-wrap:wrap}.tab{flex:1;padding:12px;background:#1a1a3a;border-radius:12px;text-align:center;cursor:pointer;font-weight:bold}.tab.active{background:#00ff00;color:#000}
+.hidden{display:none}
+table{width:100%;border-collapse:collapse;font-size:13px}th,td{border:1px solid #333;padding:8px;text-align:left}th{background:#003300}
+</style></head><body>
+<h1>📅 DEC 19 LANG<br><span>LAHAT NG NATUTUNAN - ESTIMATE</span></h1>
+<p style="text-align:center;font-size:12px">Walang Food Monster. Walang Dec 18. Dec 19 lang. Late comer ka, pero Dec 19 ka talaga.</p>
+
+<div class="top">
+<button onclick="speakAll()">🔊 AI VOICE: LAHAT NG NATUTUNAN</button>
+<button class="b2" onclick="toggleVR()">🥽 VR 3D ON/OFF</button>
+<button onclick="toggleMusic()">🎵 MUSIC</button>
+<button class="b3" onclick="speak('Kung walang AI, walang games, walang buhay!')">⭐ MAY THE FORCE BE WITH YOU</button>
+</div>
+
+<div id="actor">🐶🌍🏆💰</div>
+<div id="speech">Hi Lodi! Dec 19 lang tayo! Lahat ng natutunan mo, nandito na! VR na, nagsasalita pa ako!</div>
+
+<div class="tabs">
+<div class="tab active" onclick="show('pop',this)">🌍 POPULATION</div>
+<div class="tab" onclick="show('jobs',this)">💼 JOBS</div>
+<div class="tab" onclick="show('brain',this)">🧠 UTAK / AI</div>
+<div class="tab" onclick="show('money',this)">💰 PERA / MONETIZE</div>
+<div class="tab" onclick="show('liga',this)">🏆 LIGA</div>
+<div class="tab" onclick="show('life',this)">❤️ BUHAY</div>
+</div>
+
+<!-- POP -->
+<div id="pop" class="page">
+<div class="card"><h2>🌍 POPULATION 2000-2026 - ESTIMATE</h2>
+<p>Galawin mo slider - VR effect:</p>
+<input type="range" min="2000" max="2026" value="2026" oninput="updatePop(this.value)">
+<p style="text-align:center;font-size:32px">YEAR: <span id="popYear" style="color:#00ff00">2026</span></p>
+<p id="popInfo" style="font-size:14px;line-height:1.7"></p>
+<div class="bar"><div class="fill" id="popBar" style="width:100%"></div></div>
+<p style="font-size:13px"><b>2000:</b> 6.1B - Walang AI, puro manual.<br><b>2010:</b> 7.0B - Mobile games.<br><b>2020:</b> 7.8B - Pandemic, marami nawalan trabaho sa labas.<br><b>2026:</b> 8.2B - Ngayon, AI na lahat. Dumami ng +2.1B tao.</p>
+<button onclick="speak('Population 6 point 1 billion in 2000, 8 point 2 billion in 2026!')">🔊 AI VOICE: POPULATION</button>
+</div></div>
+
+<!-- JOBS -->
+<div id="jobs" class="page hidden">
+<div class="card"><h2>💼 JOBS - NAWALAN vs NAGKATRABAHO - ESTIMATE</h2>
+<p style="font-size:14px;line-height:1.7">
+<b>Nawalan sa factory / call center dahil sa AI:</b> ~25%<br>
+<div class="bar"><div class="fill" style="width:25%;background:#ff2d78"></div></div>
+<b>Nagkaroon ng bagong trabaho sa AI, games, content, VR:</b> ~35%<br>
+<div class="bar"><div class="fill" style="width:35%"></div></div>
+<b>Same trabaho pa rin, hindi nag-AI:</b> ~40%<br>
+<div class="bar"><div class="fill" style="width:40%;background:#00e5ff"></div></div>
+<b>Natutunan mo:</b> Hindi nawala trabaho, nagpalit lang ng klase. Dati factory, ngayon AI games. Games yun ha, hindi laro lang - games na hanapbuhay.
+</p>
+<button onclick="speak('Jobs! 25 percent lost, 35 percent new jobs in AI games!')">🔊 AI VOICE: JOBS</button>
+</div></div>
+
+<!-- BRAIN -->
+<div id="brain" class="page hidden">
+<div class="card"><h2>🧠 CRITICAL THINKING + GUMALING SA AI - ESTIMATE</h2>
+<p style="font-size:14px;line-height:1.7">
+<b>Humina mag-isip kasi copy-paste lang sa AI:</b> ~30%<br>
+<div class="bar"><div class="fill" style="width:30%;background:#ff2d78"></div></div>
+<b>Gumaling mag-isip kasi marunong mag-prompt, mag-edit, mag-check:</b> ~75% ng marunong gumamit ng AI<br>
+<div class="bar"><div class="fill" style="width:75%"></div></div>
+<b>Hindi gumagamit ng AI:</b> ~20%<br>
+<div class="bar"><div class="fill" style="width:20%;background:#00e5ff"></div></div>
+<b>AI Games:</b> Philippines 22% gumagamit, 4% kumikita. Asia 28% gumagamit, 6% kumikita. World 30% gumagamit, 5% kumikita. Yung kumikita, yung nagpu-publish ng realistic 2D, 3D, VR na parang totoo.
+</p>
+<button onclick="speak('Critical thinking! 30 percent weaker, 75 percent stronger if you use AI correctly!')">🔊 AI VOICE: UTAK</button>
+</div></div>
+
+<!-- MONEY -->
+<div id="money" class="page hidden">
+<div class="card"><h2>💰 PERA - PAYAG BA AI PARA KUMITA O HINDI? - ESTIMATE</h2>
+<table>
+<tr><th>Gawa Mo</th><th>Payag Ba?</th><th>Bayad?</th></tr>
+<tr><td><b>100% Utak ng Tao</b></td><td>✅ OO, laging payag</td><td><b>MALAKI</b></td></tr>
+<tr><td><b>Utak + AI Help</b></td><td>✅ OO, payag 2020-2026</td><td><b>MALAKI DIN</b></td></tr>
+<tr><td><b>Pure AI Lang, Walang Utak</b></td><td>❌ HINDI / BAWAL</td><td><b>WALANG PERA</b></td></tr>
+<tr><td><b>AI Gamed / Nandaya</b></td><td>❌ BAWAL NA BAWAL</td><td><b>BAN + WALANG PERA</b></td></tr>
+</table>
+<p style="font-size:14px;line-height:1.7"><b>Formula mo:</b> Walang utak = walang pera. Utak + AI help + pinaghirapan = malaki bayad. Hindi gamed yun, trabaho yun. Pure AI copy-paste lang = gamed, bawal.<br><br>
+<b>Monetize:</b> 2000-2015 bawal AI kasi wala pa AI. 2020-2026 payag AI, basta may label na AI-assisted at ikaw nag-edit. Sa Steam, Roblox, Itch.io, pwede. Sa Europe, kailangan may label.</p>
+<button onclick="speak('No brain, no money! Brain plus AI help equals big money!')">🔊 AI VOICE: PERA</button>
+</div></div>
+
+<!-- LIGA -->
+<div id="liga" class="page hidden">
+<div class="card"><h2>🏆 LIGA - PHILIPPINES, ASIA, WORLD</h2>
+<p style="font-size:14px;line-height:1.8">
+<b>🇵🇭 PHILIPPINES:</b> 2000: 77M → 2026: 115M. Payag AI kumita. Bayad: ₱500 - ₱50,000 per game. Kahit sa Naic ka lang, pwede ka mag-publish.<br><br>
+<b>🌏 ASIA:</b> Japan, Korea, China, India. Magaling sa 3D, anime, VR. 28% gumagamit, 6% kumikita.<br><br>
+<b>🌍 WORLD:</b> USA, Europe. 30% gumagamit, 5% kumikita. USA gumawa ng AI, Europe mahigpit sa AI Act.<br><br>
+<b>LIGA NATIN:</b> PH Liga, Asia Liga, World Liga. Rules: Bawal pure AI lang. Kailangan may utak + pinaghirapan. Yun may malaking bayad. Hindi pera labanan, utak labanan.
+</p>
+<button onclick="speak('Philippines, Asia, World, Liga! Brain labanan, hindi pera!')">🔊 AI VOICE: LIGA</button>
+</div></div>
+
+<!-- LIFE -->
+<div id="life" class="page hidden">
+<div class="card"><h2>❤️ BUHAY - KUNG WALANG AI, WALANG GAMES, WALANG BUHAY</h2>
+<p style="font-size:15px;line-height:1.9">
+<b>Kung Walang AI:</b><br>
+- Walang games, manual lahat, mabagal<br>
+- Mahirap maghanap trabaho<br>
+- Gutom, patay ka na, walang pambili pagkain<br>
+- Tamad ka, wala tutulong<br><br>
+<b>Kung May AI:</b><br>
+- May games, mabilis, may Band, Curse, Doom, Population<br>
+- Madali maghanap trabaho sa AI games<br>
+- May buhay, may trabaho, may pagkain<br>
+- Tamad ka, may AI tutulong gumawa ng games. Hindi ka tanga, diskarte yun.<br><br>
+<b>AI SAVES LIVES.</b> Games yun ha, hindi laro lang. Games na hanapbuhay. Para sa malawakang trabaho sa Asya at buong mundo, <b>OO, NAKAKATULONG ANG AI SA HANAPBUHAY.</b>
+</p>
+<button onclick="speak('AI saves lives! Kung walang AI, walang games, walang buhay!')">🔊 AI VOICE: BUHAY</button>
+</div></div>
+
+<div class="card" style="text-align:center">
+<h3>🚀 BUKAS, GAGAWIN MO WEBSITE LAHAT NG MGA YAN</h3>
+<p style="font-size:13px">Bukas: Step 1 - Copy mo to. Step 2 - Drag sa Netlify Drop. Step 3 - Live na, pwede mo na i-share. Dec 19 lang, walang Dec 18, walang Food Monster.</p>
+<button onclick="speak('Bukas, gagawin mo website lahat ng mga yan! Goodluck Lodi!')">🔊 AI VOICE: BUKAS</button>
+</div>
+
+<script>
+function show(id,el){document.querySelectorAll('.page').forEach(p=>p.classList.add('hidden'));document.getElementById(id).classList.remove('hidden');document.querySelectorAll('.tab').forEach(t=>t.classList.remove('active'));el.classList.add('active');speak(el.innerText)}
+function speak(t){let u=new SpeechSynthesisUtterance(t);u.lang='en-US';u.rate=1;u.pitch=0.9;speechSynthesis.speak(u);document.getElementById('speech').innerText=t}
+let actx, musicOn=false, mt;function tone(f){try{if(!actx)actx=new (window.AudioContext||window.webkitAudioContext)();let o=actx.createOscillator(),g=actx.createGain();o.frequency.value=f;o.connect(g).connect(actx.destination);o.start();g.gain.exponentialRampToValueAtTime(.001,actx.currentTime+.3);o.stop(actx.currentTime+.3)}catch(e){}}
+function toggleVR(){document.body.classList.toggle('vr');speak(document.body.classList.contains('vr')?'VR 3D mode on!':'VR mode off!')}
+function toggleMusic(){musicOn=!musicOn;if(musicOn){mt=setInterval(()=>tone(Math.random()*600+200),400);speak('Music on!')}else clearInterval(mt)}
+function speakAll(){speak('Dec 19 lang! Population, Jobs, Brain, Money, Liga, Life! Kung walang AI, walang games, walang buhay! AI saves lives!')}
+let popData={2000:'2000: 6.1B tao, walang AI, puro manual, malakas critical thinking.',2010:'2010: 7.0B, mobile games, nagkaroon ng Unity jobs.',2020:'2020: 7.8B, pandemic, marami nawalan trabaho sa labas, lumipat sa AI at games.',2026:'2026 NGAYON: 8.2B, 22% PH gumagamit ng AI tools, 4% kumikita. Yung kumikita, yung nagpu-publish ng realistic 2D, 3D, VR na parang totoo.'};
+function updatePop(y){document.getElementById('popYear').innerText=y;document.getElementById('popInfo').innerText=popData[y]||popData[2026];document.getElementById('popBar').style.width=(70+(y-2000))+'%';tone(600)}
+updatePop(2026);
+</script></body></html>
